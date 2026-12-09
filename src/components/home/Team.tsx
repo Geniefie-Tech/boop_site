@@ -67,12 +67,12 @@ const teamMembers: TeamMember[] = [
     role: "Software Engineer",
     image: ayush,
   },
-  {
-    id: 10,
-    name: "Indrajit Singh",
-    role: "Head of Production",
-    image: inderjit,
-  },
+  // {
+  //   id: 10,
+  //   name: "Indrajit Singh",
+  //   role: "Head of Production",
+  //   image: inderjit,
+  // },
   // {
   //   id: 11,
   //   name: "Udit Gupta",
